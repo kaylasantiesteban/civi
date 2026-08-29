@@ -1,6 +1,7 @@
 # civi
 
 `civi` is a Cloudflare-native civic resource directory and reliability lab. Visitors can choose Austin, San Francisco, or San Diego, open official local election, emergency, transit, and library resources, and run controlled scenarios that demonstrate how a future monitoring system could respond to slow or unavailable public websites.
+https://civi.kaylasantiesteban04.workers.dev/
 
 ## What it demonstrates
 
