@@ -10,7 +10,7 @@ const localBindingConfig = {
   d1_databases: [
     {
       binding: "DB",
-      database_name: "civi-local",
+      database_name: "civi-db",
       database_id: LOCAL_DATABASE_ID,
     },
   ],
