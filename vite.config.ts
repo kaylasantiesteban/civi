@@ -2,7 +2,7 @@ import vinext from "vinext";
 import { defineConfig } from "vite";
 
 const LOCAL_DATABASE_ID =
-  "00000000-0000-4000-8000-000000000000";
+  "bbd01859-b3b4-4fdb-8fac-cca5f4874652";
 
 const localBindingConfig = {
   main: "./worker/index.ts",
